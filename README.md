@@ -147,3 +147,21 @@ Follow the step-by-step checklist in [TASKS.md](TASKS.md). Part A is in Google S
 - Google Sheets workbook (Part A), shared as view-only
 - `AirQuality_Analysis.xlsx` (Part B) with sheets **Raw → Clean → Assumptions → Pivots → Tests → Dashboard → Insights**
 - A one-page PDF summary
+
+## 9. Submission
+
+| Deliverable | File |
+|---|---|
+| Part A: Google Sheets workbook (view-only) | [Open the Google Sheet](https://docs.google.com/spreadsheets/d/1--9FDm9-8BoAO2JFIw3hrpTIza_h8UdfN_rSgvMB2WA/edit?usp=sharing) · Excel copy: [AirQuality_2015_16.xlsx](deliverables/AirQuality_2015_16.xlsx) |
+| Part B: Excel workbook (2015–2020) | [AirQuality_Analysis.xlsx](deliverables/AirQuality_Analysis.xlsx) |
+| One-page summary | [AirQuality_Summary.pdf](deliverables/AirQuality_Summary.pdf) |
+| Dashboard preview | [dashboard_part_a.png](deliverables/dashboard_part_a.png) |
+| Python EDA notebook (23-step checklist) | [National_Air_Quality_EDA.ipynb](notebook/National_Air_Quality_EDA.ipynb) |
+| Cleaned 2015–2016 city data | [city_day_cleaned.csv](notebook/city_day_cleaned.csv) |
+
+The notebook follows the 23-step EDA structure of [Retail Sales Dataset Analysis](https://www.kaggle.com/code/satyakidas07/retail-sales-dataset-analysis) by Satyaki Das (Apache 2.0).
+
+**Additional findings**
+- **Year-on-year comparisons need matching months.** Patna's 28% "improvement" becomes a 7% rise once only months with data in both years are compared (Oct–Dec: 337 → 359). Lucknow's 20% rise shrinks to about 5%.
+- **2015–2019 trend:** the same five cities improved about 20% (181 → 145), less than the 26% suggested by the all-city average, which changes as new cities join.
+- **2020 lockdown:** against the same weeks of 2019, PM2.5 fell 44% and NO₂ 44%. Counting only the 19 cities with data in both years, PM2.5 still fell 38%.
