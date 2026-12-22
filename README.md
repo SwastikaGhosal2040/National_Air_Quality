@@ -159,8 +159,6 @@ Follow the step-by-step checklist in [TASKS.md](TASKS.md). Part A is in Google S
 | Python EDA notebook (23-step checklist) | [National_Air_Quality_EDA.ipynb](notebook/National_Air_Quality_EDA.ipynb) |
 | Cleaned 2015–2016 city data | [city_day_cleaned.csv](notebook/city_day_cleaned.csv) |
 
-The notebook follows the 23-step EDA structure of [Retail Sales Dataset Analysis](https://www.kaggle.com/code/satyakidas07/retail-sales-dataset-analysis) by Satyaki Das (Apache 2.0).
-
 **Additional findings**
 - **Year-on-year comparisons need matching months.** Patna's 28% "improvement" becomes a 7% rise once only months with data in both years are compared (Oct–Dec: 337 → 359). Lucknow's 20% rise shrinks to about 5%.
 - **2015–2019 trend:** the same five cities improved about 20% (181 → 145), less than the 26% suggested by the all-city average, which changes as new cities join.
